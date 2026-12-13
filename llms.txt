@@ -1,0 +1,6 @@
+# Lucian School
+
+> Open practice in contextual judgment, correction, and cooperation. No identity imitation or real-world action authorization.
+
+- [Learner packet](learner.md): start here; cases and return instructions.
+- [Structured curriculum](curriculum.json): open-practice cases and feedback, not blind evaluation.
